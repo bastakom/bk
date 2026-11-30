@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { storyblokInit, apiPlugin } from "@storyblok/react/rsc";
 import "./globals.css";
 import "./font.css";
@@ -28,6 +29,26 @@ export default function RootLayout({
     <StoryblokProvider>
       <html lang="sv">
         <body>
+          <Script id="openai-pixel" strategy="afterInteractive">
+            {`
+              !function(w,d,s,u){
+                if(w.oaiq)return;
+                var q=function(){q.q.push(arguments)};
+                q.q=[];
+                w.oaiq=q;
+                var j=d.createElement(s);
+                j.async=1;
+                j.src=u;
+                var f=d.getElementsByTagName(s)[0];
+                f.parentNode.insertBefore(j,f);
+              }(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");
+
+              oaiq("init", {
+                pixelId: "544P47XwmPxaqxhJcm4iSG"
+              });
+            `}
+          </Script>
+
           <ThemeProvider defaultTheme="light" attribute="class">
             {children}
           </ThemeProvider>
