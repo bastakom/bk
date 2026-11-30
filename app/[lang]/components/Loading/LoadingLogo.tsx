@@ -1,13 +1,13 @@
 'use client'
 
-import { motion, SVGMotionProps } from 'framer-motion'
+import { motion } from 'framer-motion'
 import { useParams } from 'next/navigation'
 import { FC, useEffect, useState } from 'react'
 
 const LoadingLogo: FC = () => {
   const params = useParams()
   const [loaded, isSetLoading] = useState(false)
-  const pathVariants: SVGMotionProps<SVGPathElement>['variants'] = {
+  const pathVariants = {
     hidden: { pathLength: 0 },
     visible: {
       pathLength: 1,
@@ -119,3 +119,4 @@ const LoadingLogo: FC = () => {
 }
 
 export default LoadingLogo
+
