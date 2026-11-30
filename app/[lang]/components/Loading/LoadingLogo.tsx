@@ -96,7 +96,7 @@ const LoadingLogo: FC = () => {
               />
               <motion.path
                 d="M280 345 c0 -12 18 -15 103 -15 102 0 127 -7 127 -36 0 -34 -30 -44 -131 -44 -81 0 -99 -3 -99 -15 0 -12 19 -15 108 -15 100 0 110 2 130 23 27 29 28 71 2 97 -18 18 -33 20 -130 20 -91 0 -110 -3 -110 -15z"
-                variants={pathVariants}
+                variants={pathVariants as any}
                 initial="hidden"
                 animate="visible"
               />
