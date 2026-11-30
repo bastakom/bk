@@ -43,6 +43,12 @@ const Form = ({ blok, settings }) => {
       if (response.ok) {
         setStatus('success')
         setSent(true)
+
+        if (typeof window !== 'undefined' && typeof window.oaiq === 'function') {
+          window.oaiq('track', 'lead_created', {
+            type: 'customer_action',
+          })
+        }
       } else {
         setStatus('error')
         setSent(false)
@@ -246,3 +252,4 @@ const Form = ({ blok, settings }) => {
 }
 
 export default Form
+
