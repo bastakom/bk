@@ -29,6 +29,19 @@ export default function RootLayout({
     <StoryblokProvider>
       <html lang="sv">
         <body>
+          <Script
+            src="https://www.googletagmanager.com/gtag/js?id=G-SN84VWEW1G"
+            strategy="afterInteractive"
+          />
+          <Script id="google-analytics" strategy="afterInteractive">
+            {`
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', 'G-SN84VWEW1G');
+            `}
+          </Script>
+
           <Script id="openai-pixel" strategy="afterInteractive">
             {`
               !function(w,d,s,u){
