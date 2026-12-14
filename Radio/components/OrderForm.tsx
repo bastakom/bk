@@ -42,8 +42,8 @@ const fields = [
     name: 'saljare',
     label: 'Säljare',
     type: 'text',
-    required: true,
-    help: 'Namnet på ansvarig säljare internt.',
+    required: false,
+    help: 'Namnet på ansvarig säljare internt (valfritt).',
   },
   {
     name: 'kampanjperiod',
