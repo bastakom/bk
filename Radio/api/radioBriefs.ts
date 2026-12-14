@@ -15,7 +15,6 @@ const REQUIRED_FIELDS: Array<[string, string]> = [
   ['kund', 'Kund'],
   ['kontaktperson', 'Kontaktperson'],
   ['epost', 'E-post'],
-  ['saljare', 'Säljare'],
   ['deadline', 'Deadline'],
   ['format', 'Format'],
   ['antal_spottar', 'Antal spottar'],
